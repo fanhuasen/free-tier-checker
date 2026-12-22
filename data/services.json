@@ -108,5 +108,71 @@
     "verdict": "record-only",
     "checked": "2026-12-21",
     "source": "https://www.cloudflare.com/terms/"
+  },
+  {
+    "name": "switched.cloud",
+    "category": "vps",
+    "free_tier": "root SSH, 10 shared IPv4 ports, runtime clock: starts 3 days, 1 Cloud Token = 1 day via surveys/ads",
+    "card_required": "no",
+    "network": "shared IPv4 ports + IPv6",
+    "terms_note": "runtime burns even when shut down, deleted 3 days after runtime ends, no backups",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://switched.cloud/"
+  },
+  {
+    "name": "NatBox free trial",
+    "category": "nat-vps",
+    "free_tier": "256MB / 0.5 core / 3GB, 1 month, EU",
+    "card_required": "no",
+    "network": "5 forwarded IPv4 ports + routed /80 IPv6",
+    "terms_note": "personal VPN explicitly allowed, slots drop via Telegram code, gone in ~1 minute, not renewed",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://natbox.io/free-vps-trial"
+  },
+  {
+    "name": "AlaVPS",
+    "category": "vps",
+    "free_tier": "advertised 2 vCPU / 6-8GB / 120-128GB KVM, dedicated IPv4",
+    "card_required": "contradictory: pages say no card and card-for-verification",
+    "network": "dedicated IPv4 claimed",
+    "terms_note": "orders reported pending forever, Trustpilot 1.9, listed as data-harvesting free-VPS provider",
+    "verdict": "dead",
+    "checked": "2026-12-22",
+    "source": "https://alavps.com/free-linux-vps.html"
+  },
+  {
+    "name": "GratisVPS",
+    "category": "vps",
+    "free_tier": "advertised 2 vCPU / 2GB / 40GB, free 1 year, 8 regions",
+    "card_required": "no card, SMS wall reported",
+    "network": "shared IPv4 claimed",
+    "terms_note": "multiple reports: SMS verification then no root password issued, ad-click activation",
+    "verdict": "dead",
+    "checked": "2026-12-22",
+    "source": "https://gratisvps.net"
+  },
+  {
+    "name": "OpenWorld",
+    "category": "vps",
+    "free_tier": "1 vCore / 512MB / 5GB, Honduras, consumer hardware hobby project",
+    "card_required": "no, Discord login",
+    "network": "public IPv6 + NAT IPv4 via WARP, ~50Mbps, 50GB/week",
+    "terms_note": "7-day manual renewal, unrenewed auto-suspended/deleted, no guarantees",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://openworld.eu.org/faq"
+  },
+  {
+    "name": "VPSFree.io",
+    "category": "nat-vps",
+    "free_tier": "192MB NAT mini, Amsterdam, sponsor-click renewal every 10 days",
+    "card_required": "no",
+    "network": "NAT IPv4",
+    "terms_note": "AUP explicitly bans VPN/proxy/tunnel software on free servers incl. personal use",
+    "verdict": "record-only",
+    "checked": "2026-12-22",
+    "source": "https://vpsfree.io/acceptable-use"
   }
 ]
