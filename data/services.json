@@ -174,5 +174,27 @@
     "verdict": "record-only",
     "checked": "2026-12-22",
     "source": "https://vpsfree.io/acceptable-use"
+  },
+  {
+    "name": "ASCS Cloud",
+    "category": "container",
+    "free_tier": "1 vCPU / 512MB / 16GB LXC, Alberta Canada, public IPv6",
+    "card_required": "no",
+    "network": "IPv6 only, NAT IPv4 is paid add-on",
+    "terms_note": "30-day manual renewal, no uptime agreement, free run 300/300 claimed out of stock as of 2026-11-28",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://cloud.ascsonoway.com/docs/free-tier/"
+  },
+  {
+    "name": "Leapcell",
+    "category": "serverless",
+    "free_tier": "Hobby $0: 20 projects up to 3 vCPU/4GB each, 100k invocations/mo, 3 GB-hours, 1 free PostgreSQL, Redis 100k commands",
+    "card_required": "no",
+    "network": "HTTPS serverless, scale to zero, 2GB egress/mo",
+    "terms_note": "non-commercial, persistent always-on servers are paid, overage returns 429",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://www.leapcell.io/pricing"
   }
 ]
