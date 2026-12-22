@@ -207,5 +207,38 @@
     "verdict": "limited",
     "checked": "2026-12-22",
     "source": "https://uppcoder.com"
+  },
+  {
+    "name": "Altare",
+    "category": "vps-container",
+    "free_tier": "4GB RAM / 15GB disk, 1 instance, no idle sleep (new-team tier)",
+    "card_required": "no, but Discord login + phone verification",
+    "network": "Pterodactyl container, not a full VM",
+    "terms_note": "Terms explicitly ban proxy/VPN/relay use",
+    "verdict": "record-only",
+    "checked": "2026-12-22",
+    "source": "https://altare.gg"
+  },
+  {
+    "name": "URnetwork",
+    "category": "proxy",
+    "free_tier": "1 managed HTTPS proxy on free tier; WireGuard/SOCKS5 and fixed exit are Pro",
+    "card_required": "no",
+    "network": "Volunteer residential exits; exit can drop when the host goes offline",
+    "terms_note": "Free exit stability not officially guaranteed; multi-account farming not used",
+    "verdict": "record-only",
+    "checked": "2026-12-22",
+    "source": "https://ur.io"
+  },
+  {
+    "name": "Ghostdock Free",
+    "category": "agent sandbox",
+    "free_tier": "2 vCPU / 4 GiB cloud host, 50 GiB disk, microVMs, 200 awake hours/month, sleeps after 15 idle minutes",
+    "card_required": "no, email code + passkey",
+    "network": "Germany (Finland backup), public URL per port, no direct public IPv4 stated",
+    "terms_note": "early access, no uptime promise; built for AI agents via CLI/MCP",
+    "verdict": "limited",
+    "checked": "2026-12-23",
+    "source": "https://ghostdock.ai"
   }
 ]
