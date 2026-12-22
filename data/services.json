@@ -1,12 +1,112 @@
 [
-  {"name":"AWS new-account credits","category":"cloud","free_tier":"up to $200 credits / 6 months, EC2 t3.small etc.","card_required":"usually no, may be asked by region/risk","network":"public IPv4 available","terms_note":"one credit grant per person, alt accounts banned","verdict":"usable","checked":"2026-12-21","source":"https://aws.amazon.com/free/"},
-  {"name":"Vertex Nodes","category":"vps","free_tier":"2 vCPU / 4GB / 50GB KVM root, Discord login","card_required":"no","network":"IPv6 only, public IPv4 costs 2500 credits (min $5 top-up)","terms_note":"very new provider, no stated instance lifetime","verdict":"limited","checked":"2026-12-22","source":"https://vertexnodes.top/vps"},
-  {"name":"NeoHeberg","category":"container","free_tier":"25% vCPU / 512MB / 5GB, 250GB/mo","card_required":"no","network":"IPv6 only, no IPv4 egress","terms_note":"shared kernel container, manual renewal, bots banned in client area","verdict":"limited","checked":"2026-12-22","source":"https://dash.neoheberg.fr"},
-  {"name":"Weeny Cloud","category":"hosting","free_tier":"1 vCPU / 1GB / 10GiB, root+SSH, 7-day 4GB trial","card_required":"no","network":"HTTPS URL only, no direct TCP/UDP on free tier","terms_note":"sleeps after 30 idle minutes, custom domain is paid","verdict":"limited","checked":"2026-12-22","source":"https://weeny.cloud/free"},
-  {"name":"Lightning AI Studio","category":"sandbox","free_tier":"4 CPU / ~16GB, 1 free Studio","card_required":"no, real phone required","network":"no public IP, one HTTPS entry","terms_note":"4-hour restart, 10-minute idle sleep","verdict":"limited","checked":"2026-12-22","source":"https://lightning.ai"},
-  {"name":"ModelScope Notebook","category":"notebook","free_tier":"CPU 8c32G long-term, GPU 24GB VRAM 36h one-time, 100GB storage","card_required":"no, Aliyun real-name binding required","network":"web IDE only, no public IP/ports","terms_note":"single run max 10h, idle 1h auto-close","verdict":"limited","checked":"2026-12-22","source":"https://modelscope.cn/docs/notebook/intro"},
-  {"name":"Nodaroo","category":"container","free_tier":"was 6GB container + 4GB VPS, Discord login","card_required":"no","network":"IPv6 only","terms_note":"acquired Dec 2026, no new free servers, shutdown 2026-12-30","verdict":"dead","checked":"2026-12-22","source":"https://nodaroo.com/terms/"},
-  {"name":"RackNerd giveaway","category":"giveaway","free_tier":"100 VPS free for a year, community event","card_required":"no","network":"dedicated IPv4","terms_note":"event ended Oct 2026, 150 machines given, list posts still circulate it as live","verdict":"dead","checked":"2026-12-22","source":"https://lowendtalk.com"},
-  {"name":"is*hosting Hosting for Good","category":"grant","free_tier":"free VPS or dedicated server, 12 months, renewable","card_required":"no","network":"full server","terms_note":"OSI-licensed open-source projects or registered nonprofits only, rolling review","verdict":"usable","checked":"2026-12-22","source":"https://ishosting.com/en/for-good"},
-  {"name":"Cloudflare Workers/Pages for proxy","category":"hosting","free_tier":"generous free quota","card_required":"no","network":"HTTPS only","terms_note":"terms explicitly ban VPN/proxy services, account termination without notice","verdict":"record-only","checked":"2026-12-21","source":"https://www.cloudflare.com/terms/"}
+  {
+    "name": "AWS new-account credits",
+    "category": "cloud",
+    "free_tier": "up to $200 credits / 6 months, EC2 t3.small etc.",
+    "card_required": "usually no, may be asked by region/risk",
+    "network": "public IPv4 available",
+    "terms_note": "one credit grant per person, alt accounts banned",
+    "verdict": "usable",
+    "checked": "2026-12-21",
+    "source": "https://aws.amazon.com/free/"
+  },
+  {
+    "name": "Vertex Nodes",
+    "category": "vps",
+    "free_tier": "2 vCPU / 4GB / 50GB KVM root, Discord login",
+    "card_required": "no",
+    "network": "IPv6 only, public IPv4 costs 2500 credits (min $5 top-up)",
+    "terms_note": "very new provider, no stated instance lifetime",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://vertexnodes.top/vps"
+  },
+  {
+    "name": "NeoHeberg",
+    "category": "container",
+    "free_tier": "25% vCPU / 512MB / 5GB, 250GB/mo; services paid with Coins earned by watching ads or bought",
+    "card_required": "no",
+    "network": "IPv6 only, no IPv4 egress",
+    "terms_note": "shared kernel container, manual renewal, bots banned in client area; homepage 2026-12-22: 1566 members, 1226 active services, Paris only",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://neoheberg.fr/fr/"
+  },
+  {
+    "name": "Weeny Cloud",
+    "category": "hosting",
+    "free_tier": "1 vCPU / 1GB / 10GiB, root+SSH, 7-day 4GB trial",
+    "card_required": "no",
+    "network": "HTTPS URL only, no direct TCP/UDP on free tier",
+    "terms_note": "sleeps after 30 idle minutes, custom domain is paid",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://weeny.cloud/free"
+  },
+  {
+    "name": "Lightning AI Studio",
+    "category": "sandbox",
+    "free_tier": "4 CPU / ~16GB, 1 free Studio",
+    "card_required": "no, real phone required",
+    "network": "no public IP, one HTTPS entry",
+    "terms_note": "4-hour restart, 10-minute idle sleep",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://lightning.ai"
+  },
+  {
+    "name": "ModelScope Notebook",
+    "category": "notebook",
+    "free_tier": "CPU 8c32G long-term, GPU 24GB VRAM 36h one-time, 100GB storage",
+    "card_required": "no, Aliyun real-name binding required",
+    "network": "web IDE only, no public IP/ports",
+    "terms_note": "single run max 10h, idle 1h auto-close",
+    "verdict": "limited",
+    "checked": "2026-12-22",
+    "source": "https://modelscope.cn/docs/notebook/intro"
+  },
+  {
+    "name": "Nodaroo",
+    "category": "container",
+    "free_tier": "was 6GB container + 4GB VPS, Discord login",
+    "card_required": "no",
+    "network": "IPv6 only",
+    "terms_note": "acquired Dec 2026, no new free servers, shutdown 2026-12-30",
+    "verdict": "dead",
+    "checked": "2026-12-22",
+    "source": "https://nodaroo.com/terms/"
+  },
+  {
+    "name": "RackNerd giveaway",
+    "category": "giveaway",
+    "free_tier": "100 VPS free for a year, community event",
+    "card_required": "no",
+    "network": "dedicated IPv4",
+    "terms_note": "event ended Oct 2026, 150 machines given, list posts still circulate it as live",
+    "verdict": "dead",
+    "checked": "2026-12-22",
+    "source": "https://lowendtalk.com"
+  },
+  {
+    "name": "is*hosting Hosting for Good",
+    "category": "grant",
+    "free_tier": "free VPS or dedicated server, 12 months, renewable",
+    "card_required": "no",
+    "network": "full server",
+    "terms_note": "OSI-licensed open-source projects or registered nonprofits only, rolling review",
+    "verdict": "usable",
+    "checked": "2026-12-22",
+    "source": "https://ishosting.com/en/for-good"
+  },
+  {
+    "name": "Cloudflare Workers/Pages for proxy",
+    "category": "hosting",
+    "free_tier": "generous free quota",
+    "card_required": "no",
+    "network": "HTTPS only",
+    "terms_note": "terms explicitly ban VPN/proxy services, account termination without notice",
+    "verdict": "record-only",
+    "checked": "2026-12-21",
+    "source": "https://www.cloudflare.com/terms/"
+  }
 ]
