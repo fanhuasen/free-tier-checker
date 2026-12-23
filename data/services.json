@@ -240,5 +240,16 @@
     "verdict": "limited",
     "checked": "2026-12-23",
     "source": "https://ghostdock.ai"
+  },
+  {
+    "name": "PC Place Free",
+    "category": "agent sandbox",
+    "free_tier": "1GB RAM / 10GB disk Linux VM, root/SSH/Chrome desktop, 100 running hours/month, sleeps after 15 idle minutes",
+    "card_required": "no, GitHub sign-in (account 30+ days)",
+    "network": "Virginia US datacenter, HTTPS address per port",
+    "terms_note": "one per person, deleted after 30 days unused, mail/mining/scanning banned, places limited",
+    "verdict": "limited",
+    "checked": "2026-12-23",
+    "source": "https://pc.place/free"
   }
 ]
