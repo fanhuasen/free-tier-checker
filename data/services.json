@@ -339,5 +339,16 @@
     "verdict": "limited",
     "checked": "2026-12-25",
     "source": "https://dl.new/free"
+  },
+  {
+    "name": "Northwest free domain",
+    "category": "domain",
+    "free_tier": "first domain free up to $25/year while eligible and kept with Northwest, including renewal; domain privacy and business identity services advertised",
+    "card_required": "identity/card verification reported at checkout; not usable without an eligible payment/identity path",
+    "network": "registrar-hosted domain, 60-day transfer lock; early transfer fee applies",
+    "terms_note": "accurate current information required; scraping/reverse-engineering/misuse prohibited; Northwest may terminate service at any time; fingerprint-browser/node-rotation automation to bypass risk checks is not a sanctioned method",
+    "verdict": "record-only",
+    "checked": "2026-12-25",
+    "source": "https://www.northwestregisteredagent.com/terms-policy"
   }
 ]
