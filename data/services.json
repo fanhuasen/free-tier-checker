@@ -467,5 +467,15 @@
     "terms_note": "small free sandbox, session-capped, not a 24h server",
     "verdict": "limited",
     "checked": "2026-12-25"
+  },
+  {
+    "name": "MCServerHost",
+    "category": "game hosting",
+    "free_tier": "Free Minecraft server up to 4GB RAM/10GB storage, one per account, auto-sleep when empty, queue when free nodes busy",
+    "card_required": "no",
+    "public_ipv4": "game server address/subdomain only, not a general VPS",
+    "terms_note": "Minecraft-only panel; free server shows host chat message every 15 minutes while players online",
+    "verdict": "limited",
+    "checked": "2026-12-25"
   }
 ]
