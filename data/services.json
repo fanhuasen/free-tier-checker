@@ -350,5 +350,16 @@
     "verdict": "record-only",
     "checked": "2026-12-25",
     "source": "https://www.northwestregisteredagent.com/terms-policy"
+  },
+  {
+    "name": "Vyce Cloud Vps-Mini",
+    "category": "vps-container",
+    "free_tier": "1 core / 2 GB RAM / 6 GB disk, root SSH, browser terminal, public IPv6, 20 ports (1 SSH + 19 app)",
+    "card_required": "no card; GitHub account at least 30 days old",
+    "network": "IPv6 only, no dedicated IPv4; Europe and Asia listed, USA coming soon; free slots first come first served",
+    "terms_note": "manual dashboard renewal required (official FAQ does not state interval; a user report says every 24 hours); stopped free server deleted after 3 days; homepage returned Cloudflare 522 on 2026-12-20 and again 2026-12-25, current stock unverified",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://vyce.cloud/"
   }
 ]
