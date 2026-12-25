@@ -361,5 +361,71 @@
     "verdict": "limited",
     "checked": "2026-12-25",
     "source": "https://vyce.cloud/"
+  },
+  {
+    "name": "KmerHosting Free VPS",
+    "category": "vps-container",
+    "free_tier": "1 vCPU / 256 MB RAM / 3 GB disk / 3 GB traffic per month, root LXC, free indefinitely after approval; no sharing post or monthly renewal since 2026-12-24, use at least once every 30 days",
+    "card_required": "no card or payment needed",
+    "network": "France hosts; shared public IPv4, one TCP SSH port and same UDP port, HTTPS via Domains tab; personal WireGuard supported",
+    "terms_note": "one per account; inactive after 30 days without use, deleted after 60; mining/spam/attacks/phishing/illegal use banned; 3 GB traffic makes daily proxy use impractical",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://kmerhosting.com/docs/services/free-vps"
+  },
+  {
+    "name": "EUserv VS2-free",
+    "category": "vps-container",
+    "free_tier": "1 vCPU @1 GHz / 1 GB RAM / 10 GB HDD / 1 TB traffic per month, root container",
+    "card_required": "no card reported; account verification and personal details required",
+    "network": "IPv6 only, one /128, no included IPv4; paid IPv4 optional",
+    "terms_note": "one-month contract with manual renewal and emailed PIN; missed renewal stops server; traffic throttled to 1 Mbit/s after 1 TB",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://www.euserv.com/en/virtual-private-server/root-vserver/v2/vs2-free.php"
+  },
+  {
+    "name": "Hax.co.id Free VPS",
+    "category": "vps-container",
+    "free_tier": "free IPv6-only VPS for 7 days, renewable; CPU/RAM/disk not fixed in public docs",
+    "card_required": "no card field reported; Telegram account/ID required",
+    "network": "IPv6 only, /112 subnet reported; seats limited by datacenter stock",
+    "terms_note": "renewal extends no more than one week past renewal day; expired servers cleaned up daily, no backup/support; mining/torrent banned in community notices",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://wiki.hax.co.id/ipv6-servers/getting-started/"
+  },
+  {
+    "name": "FreeVPS.org",
+    "category": "vps-container",
+    "free_tier": "regular: 1 fair-share core / 1 GB RAM / 20 GB disk / 250 GB bandwidth, 20 NAT IPv4 ports and IPv6 subnet; Tokyo/Singapore are donation-only limited nodes",
+    "card_required": "no card for regular plan; donor nodes require at least $5 charity donation proof",
+    "network": "NAT IPv4 with 20 forwarded ports plus IPv6; no SLA",
+    "terms_note": "requires LowEndTalk/LowEndSpirit account at least 3 months old, 50+ substantive posts, 25+ thanks and recent activity; donor plan does not bypass forum gates",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://www.freevps.org/"
+  },
+  {
+    "name": "Tencent Cloud International free trial",
+    "category": "cloud trial",
+    "free_tier": "new-product-user trials include Lighthouse 2C2G and CVM S5 2C4G for 3 months, daily quantity limited",
+    "card_required": "international account generally requires card binding or credit line before transactions; identity-only claims conflict with billing docs",
+    "network": "public cloud VM/Lighthouse in selected regions",
+    "terms_note": "trial only, product-new-user and stock limits; renewal after trial is paid",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://www.tencentcloud.com/techpedia/148178?lang=en"
+  },
+  {
+    "name": "Alibaba Cloud International ECS trial",
+    "category": "cloud trial",
+    "free_tier": "USD 90 ECS credit valid 3 months for new compute users; not a fixed always-on spec",
+    "card_required": "credit or debit card required; PayPal not accepted for free tier",
+    "network": "public cloud ECS, pay-as-you-go billing",
+    "terms_note": "one trial per user; after credit or 3 months, running resources bill pay-as-you-go",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://www.alibabacloud.com/free"
   }
 ]
