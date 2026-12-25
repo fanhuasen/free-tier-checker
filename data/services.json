@@ -104,9 +104,9 @@
     "free_tier": "generous free quota",
     "card_required": "no",
     "network": "HTTPS only",
-    "terms_note": "terms explicitly ban VPN/proxy services, account termination without notice; panel clients (e.g. NextPro/CFNext, checked 2026-12-24) are the same route",
+    "terms_note": "terms explicitly ban VPN/proxy services, account termination without notice; panel clients (e.g. NextPro/CFNext, checked 2026-12-24) are the same route; CMToolbox/WARP.yaml checked 2026-12-25: Worker/KV subscription panel for WARP plus VPN Gate volunteer exits, naming-evasion deployment still not sanctioned",
     "verdict": "record-only",
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "source": "https://www.cloudflare.com/terms/"
   },
   {
