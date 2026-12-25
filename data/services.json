@@ -211,13 +211,13 @@
   {
     "name": "Altare",
     "category": "vps-container",
-    "free_tier": "4GB RAM / 1.25 shared vCPU / 15GB disk, 10GB object storage + 1GB KV, 1 instance, no idle sleep (new-team tier)",
-    "card_required": "no, but Discord login + phone/app verification",
-    "network": "Pterodactyl container, not a full VM",
-    "terms_note": "Terms explicitly ban proxy/VPN/relay use",
+    "free_tier": "Always Free $0: 1 app, 4 GiB RAM / 125% CPU / 15 GiB disk; 10 GB U3 object storage; 1 GB KV (3M reads, 300K writes/month); 1 Postgres and 1 MySQL (256 MB memory, 1 GB storage each, 3 days daily backups); 1 Valkey (64 MB memory); 10 Edge Functions (3M requests/month); 5 Cron jobs (minimum 5-minute interval)",
+    "card_required": "no card for Always Free; phone link required until first purchase, plus Discord/app verification reported in prior checks",
+    "network": "app/container hosting pool, not a full VM; extra ports paid on free tier; idle game servers hibernate",
+    "terms_note": "no uptime SLA on Always Free; usage beyond included quotas is billed in bolts; terms explicitly ban proxy/VPN/relay use",
     "verdict": "record-only",
-    "checked": "2026-12-24",
-    "source": "https://altare.gg"
+    "checked": "2026-12-25",
+    "source": "https://altare.gg/en/pricing"
   },
   {
     "name": "URnetwork",
@@ -328,5 +328,16 @@
     "verdict": "limited",
     "checked": "2026-12-25",
     "source": "https://github.com/zordhalo/runs-on.dev"
+  },
+  {
+    "name": "dl.new Free",
+    "category": "AI model API",
+    "free_tier": "about 10M DeepSeek V4.1 Flash tokens/week with 95.5% caching applied (official estimate about 100-130 agent requests/week); API key included; resets Monday 00:00 UTC; unused tokens do not carry over",
+    "card_required": "no; GitHub sign-in, account age checked, one free account per person/GitHub account/email",
+    "network": "hosted model router/API, slower standard route on free tier; DeepSeek only",
+    "terms_note": "requests pause at weekly limit, no overage charge on free plan; cached input counted at 2%, so low cache-hit sessions consume allowance faster",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://dl.new/free"
   }
 ]
