@@ -104,9 +104,9 @@
     "free_tier": "generous free quota",
     "card_required": "no",
     "network": "HTTPS only",
-    "terms_note": "terms explicitly ban VPN/proxy services, account termination without notice",
+    "terms_note": "terms explicitly ban VPN/proxy services, account termination without notice; panel clients (e.g. NextPro/CFNext, checked 2026-12-24) are the same route",
     "verdict": "record-only",
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "source": "https://www.cloudflare.com/terms/"
   },
   {
@@ -211,12 +211,12 @@
   {
     "name": "Altare",
     "category": "vps-container",
-    "free_tier": "4GB RAM / 15GB disk, 1 instance, no idle sleep (new-team tier)",
-    "card_required": "no, but Discord login + phone verification",
+    "free_tier": "4GB RAM / 1.25 shared vCPU / 15GB disk, 10GB object storage + 1GB KV, 1 instance, no idle sleep (new-team tier)",
+    "card_required": "no, but Discord login + phone/app verification",
     "network": "Pterodactyl container, not a full VM",
     "terms_note": "Terms explicitly ban proxy/VPN/relay use",
     "verdict": "record-only",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "source": "https://altare.gg"
   },
   {
@@ -251,5 +251,82 @@
     "verdict": "limited",
     "checked": "2026-12-23",
     "source": "https://pc.place/free"
+  },
+  {
+    "name": "Gcore CDN Free",
+    "category": "CDN/DNS",
+    "free_tier": "PAYG plan fee €0: 1 TB CDN traffic/month, 1B requests, 100 included aliases, up to 30 CDN resources/account, free SSL, basic L3/L4 DDoS, first-domain WAF, unlimited DNS zones/requests, image optimization 10k/month; FastEdge free calls shown as 1M on one official section and 3M standard calls on another",
+    "card_required": "no",
+    "network": "210+ PoPs; needs your own origin (website/storage/file server) and DNS control to accelerate",
+    "terms_note": "official page says no expiry and no card to start; beyond included limits billed pay-as-you-go (docs: traffic €0.01/GB, requests €0.75/1M, image optimization €1/10k, aliases €0.10 each/month); add payment method before limit to keep delivery running. Landing page overage table still shows €15/TB, conflicting with docs/PAYG announcement",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://gcore.com/cdn/free-content-delivery-network"
+  },
+  {
+    "name": "Enzonic Deploy Free",
+    "category": "hosting",
+    "free_tier": "200 projects, 150GB/mo traffic, free subdomain+HTTPS",
+    "card_required": "no",
+    "network": "HTTPS app hosting, no public ports for a node",
+    "terms_note": "current terms s.4: proxy/VPN/tunnel allowed only on paid servers and Enzonic VPS, banned on free plans incl. free Deploy; free servers scanned, suspension and account termination possible (checked 2026-12-24, supersedes earlier reading)",
+    "verdict": "record-only",
+    "checked": "2026-12-24",
+    "source": "https://enzonic.com/legal/tos"
+  },
+  {
+    "name": "OpenRung",
+    "category": "relay",
+    "free_tier": "free relay network, no account, VLESS+REALITY, iOS/Android/desktop apps",
+    "card_required": "no",
+    "network": "foundation and volunteer relays act as direct exits",
+    "terms_note": "US 501(c)(3) nonprofit, GPL-3.0, early access with possible short interruptions; relay operators can see destination/metadata, not for important accounts",
+    "verdict": "limited",
+    "checked": "2026-12-24",
+    "source": "https://www.openrung.org/"
+  },
+  {
+    "name": "Cloudinary Free",
+    "category": "media-cdn",
+    "free_tier": "25 credits/mo shared pool: 1 credit = 1000 transformations or 1GB storage or 1GB delivery",
+    "card_required": "no",
+    "network": "image/video CDN delivery",
+    "terms_note": "free forever within quota; next tier Plus $99/mo for 225 credits, no cheap middle tier; hotlinking burns your credits",
+    "verdict": "limited",
+    "checked": "2026-12-24",
+    "source": "https://cloudinary.com/pricing"
+  },
+  {
+    "name": "InstaBox Free",
+    "category": "sandbox",
+    "free_tier": "1 machine 4 vCPU/8GiB, 20GiB disk, 100GiB egress/mo",
+    "card_required": "reported card verification at claim (single post 2026-12-24, not stated on pricing page)",
+    "network": "no dedicated inbound IPv4, HTTPS/SSH gateway",
+    "terms_note": "agent sandbox: pauses after 30 idle minutes, single run 2-8h, not a 24/7 server or node host",
+    "verdict": "limited",
+    "checked": "2026-12-24",
+    "source": "https://instabox.sh/docs/account/pricing"
+  },
+  {
+    "name": "GhostTunnel (cushell)",
+    "category": "ipv6-tunnel",
+    "free_tier": "WireGuard/SIT/GRE IPv6 tunnel, routed /64, no published byte quota",
+    "card_required": "no",
+    "network": "IPv6 only; PoPs London/Amsterdam/Warsaw per secondary listing, no US PoP found",
+    "terms_note": "hobby best-effort, no SLA; fair-usage soft cap 50 Mbit/s per tunnel (post claim of unlimited is speed-capped); tunnels inactive 7+ days auto-deleted",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://tb.cushell.com/"
+  },
+  {
+    "name": "runs-on.dev",
+    "category": "subdomain",
+    "free_tier": "one free yourname.runs-on.dev subdomain per GitHub account, profile card or point at own hosting, email forwarding",
+    "card_required": "no",
+    "network": "subdomain registry under one operator-owned domain, not an owned domain",
+    "terms_note": "GitHub account must be 30+ days old with a public repo; best-effort, dormant names may be reclaimed, not for production/uptime-critical use; post claim of permanent is overstated",
+    "verdict": "limited",
+    "checked": "2026-12-25",
+    "source": "https://github.com/zordhalo/runs-on.dev"
   }
 ]
