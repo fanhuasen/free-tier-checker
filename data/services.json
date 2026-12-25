@@ -427,5 +427,45 @@
     "verdict": "limited",
     "checked": "2026-12-25",
     "source": "https://www.alibabacloud.com/free"
+  },
+  {
+    "name": "Freestyle",
+    "category": "sandbox",
+    "free_tier": "Free plan monthly allowance; no-card reports half allowance (100 vCPU-hours), card check doubles to 200 vCPU-hours/400 GiB-hours/50GB transfer",
+    "card_required": "no for reduced free tier; $1 refundable card check for full allowance",
+    "public_ipv4": "no - agent VM sandbox, no fixed public IPv4 node",
+    "terms_note": "monthly hard-stop allowance; VMs pause when exhausted, not a 24h server",
+    "verdict": "limited",
+    "checked": "2026-12-25"
+  },
+  {
+    "name": "E2B",
+    "category": "sandbox",
+    "free_tier": "Hobby $0 with one-time $100 credit, 1-hour sessions, 10 concurrent sandboxes",
+    "card_required": "usually no; some accounts asked for $5 card verification",
+    "public_ipv4": "no - API sandbox sessions",
+    "terms_note": "one-time credit, not monthly; sandbox compute only",
+    "verdict": "limited",
+    "checked": "2026-12-25"
+  },
+  {
+    "name": "Daytona",
+    "category": "sandbox",
+    "free_tier": "advertised $200 free compute; live reports $100 no-card plus $100 after card link",
+    "card_required": "no for first $100; card for second $100",
+    "public_ipv4": "no - sandbox, outbound allowlist on low tiers",
+    "terms_note": "one-time credit, auto-stop idle, not a 24h server",
+    "verdict": "limited",
+    "checked": "2026-12-25"
+  },
+  {
+    "name": "Tensorlake",
+    "category": "sandbox",
+    "free_tier": "Free $0 forever, 1 sandbox, 1 vCPU/1GB/10GB, 2-hour sessions, unmetered sessions",
+    "card_required": "no",
+    "public_ipv4": "no - API sandbox sessions",
+    "terms_note": "small free sandbox, session-capped, not a 24h server",
+    "verdict": "limited",
+    "checked": "2026-12-25"
   }
 ]
