@@ -482,5 +482,16 @@
     "verdict": "limited",
     "checked": "2026-12-25",
     "source": "https://www.mcserverhost.com/"
+  },
+  {
+    "name": "Botkeep",
+    "category": "app hosting",
+    "free_tier": "Standard Free 1 slot 512MB/0.5 vCore/1GB 24/7 no card; CHRISTMAS2026 promo to 2027-01-02 01:00 CET, 3 slots sharing 1.5GB/1 vCore/1GB for 3 months, 10000 claims",
+    "card_required": "no",
+    "network": "managed container hosting, no general public IPv4 VPS",
+    "terms_note": "Terms s8 bans unauthorized proxies, relays, VPNs and game servers; one claim per verified Free account",
+    "verdict": "limited",
+    "checked": "2026-12-26",
+    "source": "https://botkeep.cloud/christmas-free"
   }
 ]
