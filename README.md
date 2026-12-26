@@ -28,6 +28,7 @@ python3 tools/check.py --list            # 列出全部记录
 python3 tools/check.py --no-card         # 只看免绑卡的
 python3 tools/check.py --verdict usable  # 按结论过滤
 python3 tools/check.py --search vertex   # 按名称搜索
+python3 tools/check.py --validate        # 检查每条字段齐全、带来源链接
 ```
 
 ## 原则
