@@ -647,5 +647,16 @@
   "verdict": "record-only",
   "checked": "2026-12-28",
   "source": "https://wispbyte.com/blog/free-hosting-comparison"
+ },
+ {
+  "name": "Teddy Network (teddy.autos)",
+  "category": "unknown",
+  "free_tier": "unknown: public pages checked 2026-12-31 show only a registration form and a plans page behind login; no free tier, price or card requirement stated publicly",
+  "card_required": "unknown, not stated before registration",
+  "network": "unknown; no public statement of VPS, public IPv4 or open ports",
+  "terms_note": "no terms or privacy page linked from the public registration page checked 2026-12-31; service content undisclosed, do not register on an invite link alone",
+  "verdict": "record-only",
+  "checked": "2026-12-31",
+  "source": "https://teddy.autos/"
  }
 ]
