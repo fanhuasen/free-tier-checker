@@ -680,5 +680,16 @@
   "verdict": "limited",
   "checked": "2026-12-31",
   "source": "https://fadehost.com/docs/app-free-plan/"
+ },
+ {
+  "name": "Proton VPN Free",
+  "category": "vpn",
+  "free_tier": "unlimited data, 1 device, 10 countries random, no card",
+  "card_required": "no",
+  "network": "ready-made VPN, country not selectable, no streaming/P2P on free",
+  "terms_note": "no-logs audited; excessive free use may be throttled; mainland connectivity untested",
+  "verdict": "usable",
+  "checked": "2026-12-31",
+  "source": "https://protonvpn.com/free-vpn"
  }
 ]
