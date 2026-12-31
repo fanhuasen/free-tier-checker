@@ -658,5 +658,27 @@
   "verdict": "record-only",
   "checked": "2026-12-31",
   "source": "https://teddy.autos/"
+ },
+ {
+  "name": "Bot-Hosting",
+  "category": "bot hosting",
+  "free_tier": "256MB RAM, 25% CPU, 512MB storage, 1 deployment, 1 port, no card",
+  "card_required": "no",
+  "network": "HTTPS subdomain, 1 port, no public IPv4/root VPS",
+  "terms_note": "manual renewal every 4 days in own browser, auto-renewal banned, 3-day grace then deleted; proxy/VPN relaying others banned (terms s5)",
+  "verdict": "limited",
+  "checked": "2026-12-31",
+  "source": "https://bot-hosting.net/docs/billing/free-plan"
+ },
+ {
+  "name": "FadeHost",
+  "category": "bot hosting",
+  "free_tier": "256MB RAM, 0.25 vCPU, 3GB disk, 1 app, 1GB traffic/day, no card, no renewal",
+  "card_required": "no",
+  "network": "HTTPS subdomain sleeps when idle, outbound allowlist, no raw TCP/UDP, no public IPv4",
+  "terms_note": "terms s5: proxies/VPN exit nodes on free plans banned, proxies/tunnels banned",
+  "verdict": "limited",
+  "checked": "2026-12-31",
+  "source": "https://fadehost.com/docs/app-free-plan/"
  }
 ]
