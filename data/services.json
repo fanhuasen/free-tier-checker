@@ -702,5 +702,49 @@
     "verdict": "limited",
     "checked": "2027-01-01",
     "source": "https://theultrahost.com/free-vps"
+  },
+  {
+    "name": "BedHosting Bot Start Free",
+    "category": "container",
+    "free_tier": "Bot Start free forever / no monthly fee: 0.5 vCPU, 100MB RAM, 256MB NVMe, Sao Paulo, JavaScript/Python/Lavalink, no support, 99.8% uptime claimed; traffic allowance not published on checked pages",
+    "card_required": "no card or CPF field on registration form (phone optional); whether checkout/activation asks for card or CPF unverified - not registered",
+    "network": "Node.js/Python bot container, not a VPS; public IPv4/port claim from posts unverified on official pages",
+    "terms_note": "Terms updated 2026-11-25, final provisions PS 0: using services for VPN/Tunnel/GRE connection sharing makes subscriber legally responsible for all traffic - liability allocation, not explicit permission; no explicit VPN ban found (HttpInjector/SQL Injector/IRC banned separately)",
+    "verdict": "record-only",
+    "checked": "2027-01-01",
+    "source": "https://bedhosting.com.br/bot"
+  },
+  {
+    "name": "Unbroker Cloud Free",
+    "category": "paas",
+    "free_tier": "$0/month, no payment method: 1 project, up to 2 runtime services, 250m CPU / 256MiB RAM per service, 10GB outbound per cycle, 3 runtime deploys per UTC day; managed Node.js only on Free",
+    "card_required": "no - official plans page says no payment method required",
+    "network": "Serverless PaaS, not a VPS: scales to zero when idle and wakes on request, no always-on option on Free, no Linux cloud server/root, no persistent volumes, no custom domain; post claims Silicon Valley UpCloud exit unverified",
+    "terms_note": "Terms section 4 acceptable use bans malware/spam/crypto mining/unlawful content, disrupting service, circumventing limits, unreasonable load; no explicit proxy/VPN ban or permission found in checked terms (checked 2027-01-01)",
+    "verdict": "limited",
+    "checked": "2027-01-01",
+    "source": "https://docs.unbroker.cloud/billing/plans"
+  },
+  {
+    "name": "Victus Cloud Free Discord Bot",
+    "category": "bot hosting",
+    "free_tier": "$0 free Discord-bot container; post-claimed 300MB RAM / 40% CPU / 1GB disk and Hosting-only mode not confirmed on public official pages checked 2027-01-02; new accounts also get 3 free credits",
+    "card_required": "no card for free hosting per official blog; email signup claimed in post, checkout-level state unverified - not registered",
+    "network": "Pterodactyl-managed Node.js bot container, not a VPS; no root, dedicated public IPv4 or arbitrary ports established; post-claimed German OVH exit unverified",
+    "terms_note": "official support: free servers/bots must be renewed weekly with COINS/panel Renew or they pause and are later deleted with files; ToS/AUP checked 2027-01-02 contain no explicit proxy/VPN ban, but that is not permission and product-specific rules may apply; no uptime commitment in ToS",
+    "verdict": "record-only",
+    "checked": "2027-01-02",
+    "source": "https://support.victuscloud.com/docs/discord-bots-keep-online-auto-restart"
+  },
+  {
+    "name": "Tropic Host Free VPS Trial",
+    "category": "vps",
+    "free_tier": "5-day free trial, one per person/organisation, requests reviewed: 1 vCPU / 2GB RAM / 15GB NVMe KVM, London or Frankfurt; then 24h to top up (Mini from EUR2.95/mo Frankfurt, EUR3.25/mo London) or server and data removed",
+    "card_required": "no - official free-vps page says no card required to start",
+    "network": "true KVM, full root SSH, one dedicated public IPv4, TCP/UDP open (port 25 on request)",
+    "terms_note": "official page: anything legal that fits, mining/spam/network attacks prohibited; personal-use VPN/proxy allowance reported from terms by a review site, not verified in official terms text at check - treat as unconfirmed; 5 days only, not a stable always-on free server without payment",
+    "verdict": "limited",
+    "checked": "2027-01-02",
+    "source": "https://tropic.host/en/free-vps"
   }
 ]
